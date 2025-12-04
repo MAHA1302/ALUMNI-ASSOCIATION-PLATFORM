@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Management</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .event-section {
+      background: #3498db;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .event-section h2 {
+      font-family: 'Dancing Script', cursive; 
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .event-section p {
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .event-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .box {
+      background: white;
+      color: #3498db;
+      width: 250px;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.3s, background 0.3s, color 0.3s;
+      cursor: pointer;
+    }
+
+    .box:hover {
+      background: #2980b9;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    .log {
+    margin-left: 45vw;
+    margin-top: 5vh;
+    padding: 9vh;
+      display: flex;
+    }
+
+    .log a {
+      text-decoration: none;
+      color: white;
+      background: #3498db;
+      padding: 8px 15px;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .log a:hover {
+      background: #2980b9;
+    }
+
+
+
+  button {
+    background: #e3ece3; color: white; padding: 12px 20px;
+    border: none; border-radius: 8px; cursor: pointer; font-size: 16px;
+  }
+  button:hover { 
+  background: #45a049;
+  color: black;
+ }
+ a{
+  text-decoration: none;
+ }
+ 
+  </style>
+</head>
+<body>
+
+  <section class="event-section">
+    <h2>Event Management</h2>
+    <p>Our platform organizes  |  online and offline events |   that help alumni reconnect with the college and engage in  |  network-building workshops |  , webinars, and reunions. Stay connected and participate from anywhere!</p>
+    
+    
+  <div class="event-box">
+    <a href="onlinewebminar.html" class="box">Online Webinars</a>
+    <a href="offlinereunion.html" class="box">Offline Reunions</a>
+    <a href="networking workshop.html" class="box">Networking Workshops</a>
+    <a href="industryinsight.html" class="box">Expert Talks</a>
+  </div>
+
+  <h2>Welcome to Alumni Event Portal</h2>
+<button ><a href="alumni_detail1.html " style="text-decoration: none; color: rgb(78, 109, 175);">Conduct Event</a></button>
+</head>
+
+</html>
